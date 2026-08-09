@@ -9,7 +9,9 @@ Recently graduating with a BSCS from the University of Sargodha (June 2026), I t
 
 <!-- Keeping your preferred single static working image component layout -->
 <div align="center">
-  <img src="https://via.placeholder.com/800x400?text=Your+Premium+Banner+Image+Here" alt="Banner Image" width="100%">
+  
+<img width="1983" height="793" alt="Image" src="https://github.com/user-attachments/assets/9d8747f5-06b0-4e4f-a07d-4c5fc60a8657" />
+  
 </div>
 
 - 🔭 Currently working on the **VIKI Multi-Agent AI Framework** utilizing React.js, Node.js, MongoDB, LangGraph, and Google Gemini 2.5 Flash.
