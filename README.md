@@ -19,7 +19,7 @@ Recently graduating with a BSCS from the University of Sargodha (June 2026), I t
 - 💡 Specializing in custom programming, software wireframing, and UI/UX asset creation.
 - 🎯 Goal: Delivering top-tier full-stack solutions and impactful open-source projects.
 - ⚡ Fun fact: I seamlessly combine backend engineering logic with high-end graphic design.
-- 📬 How to reach me: [{PROFILE.email}](mailto:{PROFILE.email})
+- 📬 How to reach me: Hafizatania2000@gmail.com / 03184940438
 
 ---
 
