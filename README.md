@@ -1,27 +1,28 @@
 # Hi 👋, I'm Tania Ahmad
 
-### Freelance Full-Stack, Shopify & AI Developer — building for brands in the UK 🇬🇧 · US 🇺🇸 · Canada 🇨🇦 · France 🇫🇷
+### Freelance SaaS, Full-Stack & WordPress Developer · building for businesses in the UK 🇬🇧 · US 🇺🇸 · Canada 🇨🇦 · France 🇫🇷
 
 <p>
   <a href="https://www.taniaahmad.site"><img src="https://img.shields.io/badge/Portfolio-taniaahmad.site-e2532f?style=for-the-badge" alt="Portfolio"></a>
   <a href="https://www.taniaahmad.site/work"><img src="https://img.shields.io/badge/Case%20Studies-10%2B%20live%20sites-0c0a08?style=for-the-badge" alt="Case studies"></a>
-  <a href="https://www.taniaahmad.site/free-store-audit"><img src="https://img.shields.io/badge/Free-Shopify%20Store%20Audit-c9a876?style=for-the-badge" alt="Free store audit"></a>
+  <a href="https://www.taniaahmad.site/free-website-audit"><img src="https://img.shields.io/badge/Free-Website%20Audit-c9a876?style=for-the-badge" alt="Free website audit"></a>
+  <a href="https://www.upwork.com/freelancers/~01929349781ad0e1d2"><img src="https://img.shields.io/badge/Hire%20me-Upwork-14a800?style=for-the-badge&logo=upwork&logoColor=white" alt="Hire me on Upwork"></a>
 </p>
 
 ![Profile Views](https://komarev.com/ghpvc/?username=Hafiza-Tania&color=e2532f)
 
 <div align="center">
-<img width="1983" height="793" alt="Tania Ahmad — banner" src="https://github.com/user-attachments/assets/9d8747f5-06b0-4e4f-a07d-4c5fc60a8657" />
+<img width="800" alt="Tania Ahmad, freelance SaaS and full-stack developer" src="https://www.taniaahmad.site/og/home.jpg" />
 </div>
 
 ## 🚀 About Me
 
 I run a small **freelance dev studio** from Lahore, Pakistan, and work fully remotely with businesses in the UK, US, Canada and Europe.
-I build **custom web apps & SaaS, Shopify stores and custom Shopify apps, WordPress sites, and AI features**. Every project gets a fixed quote and weekly progress updates.
+I build **SaaS products and custom web apps, WordPress sites and AI features**, and I finish or fix apps that already exist. Every project gets a fixed quote and weekly progress updates.
 
 - 🎓 BS Computer Science, University of Sargodha
 - 🔭 Currently building **VIKI**, a multi-agent AI framework (React, Node.js, MongoDB, LangGraph, Gemini)
-- 🛍 Also building **ProductDrop AI**, a Shopify app that turns product photos into ready-to-publish listings
+- 🏃 Built and launched **NutriMove**, my own workout platform on React and Supabase
 - 🎥 Sharing the build process on Instagram [@taniaahmad.site](https://www.instagram.com/taniaahmad.site) and TikTok [@lazydevtania](https://www.tiktok.com/@lazydevtania)
 - 📬 Reach me: **hafizatania2000@gmail.com** · [taniaahmad.site](https://www.taniaahmad.site)
 
@@ -31,11 +32,11 @@ I build **custom web apps & SaaS, Shopify stores and custom Shopify apps, WordPr
 
 | Service | What you get |
 |---|---|
-| 🧩 **Web Apps & SaaS** | Logins, dashboards, bookings, payments, multi-role platforms (React, Next.js, Node, PostgreSQL / MongoDB) |
-| 🛍 **Shopify Development** | Custom themes, speed fixes, conversion-focused redesigns |
-| ⚙️ **Custom Shopify Apps** | Bundles, subscriptions, bulk product tools, store automations |
-| 🤖 **AI Integration** | AI assistants, product-content generation, lead scoring, automations (Claude, OpenAI, Gemini, LangGraph) |
-| 🌐 **WordPress Websites** | Fast, mobile-first business sites built to get enquiries |
+| 🧩 **[SaaS & Web Apps](https://www.taniaahmad.site/web-app-developer)** | Logins, dashboards, bookings, payments, multi-role platforms (React, Next.js, Node, PostgreSQL / Supabase) |
+| 🌐 **[WordPress Websites](https://www.taniaahmad.site/wordpress-developer)** | Custom themes, listings and business sites built to get enquiries |
+| 🤖 **[AI Integration](https://www.taniaahmad.site/ai-integration-developer)** | AI assistants, content generation, lead scoring, automations (Claude, OpenAI, Gemini, LangGraph) |
+| 📊 **[Internal Tools](https://www.taniaahmad.site/internal-tools-developer)** | Approval apps, dashboards and client portals that replace spreadsheets |
+| 🔧 **[Finish or Fix an App](https://www.taniaahmad.site/finish-existing-web-app)** | Code review, access rules, bugs and launch for half-built or AI-built apps |
 
 ---
 
@@ -43,16 +44,23 @@ I build **custom web apps & SaaS, Shopify stores and custom Shopify apps, WordPr
 
 | Project | What I built | Live |
 |---|---|---|
-| **Drivebookee** | Driving-school SaaS: bookings, payments and messaging for four user roles | [drivebookee.com](https://drivebookee.com/) |
+| **Drivebookee** | Driving-school SaaS: bookings, invoices and payouts for five user roles | [drivebookee.com](https://drivebookee.com/) |
+| **NutriMove** | My own product: follow-along workout platform on React and Supabase | [nutrimove.site](https://nutrimove.site/) |
 | **Help Agency Pro** 🇫🇷 | Bilingual (FR/EN) lead-generation agency site with built-in booking | [helpagencypro.fr](https://helpagencypro.fr/) |
 | **BuildPro Services** 🇬🇧 | UK construction company website, Figma → React | [buildproservices.uk](https://buildproservices.uk) |
-| **MODTRIM** | Custom Shopify theme for a modular furniture brand | [modtrim.com](https://modtrim.com/) |
-| **dailyupgrd** | Shopify store with subscriptions and bundles | [dailyupgrd.com](https://dailyupgrd.com/) |
 | **City Investment Solutions** 🇬🇧 | UK financial-services website | [cityinvestmentsol.com](https://cityinvestmentsol.com/) |
 | **4FCOM** 🇫🇷 | Custom WordPress site for a French business | [4fcom.fr](https://4fcom.fr/) |
-| **VIKI** *(in progress)* | Multi-agent AI framework: React, Node.js, MongoDB, LangGraph, Gemini | — |
+| **VIKI** *(in progress)* | Multi-agent AI framework: React, Node.js, MongoDB, LangGraph, Gemini | [Case study](https://www.taniaahmad.site/work/viki-multi-agent-ai) |
 
 👉 Full case studies: **[taniaahmad.site/work](https://www.taniaahmad.site/work)**
+
+---
+
+## 📝 Guides I've Written
+
+- [Supabase security checklist: 10 checks before you launch](https://www.taniaahmad.site/blog/supabase-security-checklist)
+- [How to get your AI-built app ready for real customers](https://www.taniaahmad.site/blog/ai-built-app-to-production)
+- [What a SaaS MVP actually costs](https://www.taniaahmad.site/blog/saas-mvp-cost)
 
 ---
 
@@ -72,9 +80,7 @@ I build **custom web apps & SaaS, Shopify stores and custom Shopify apps, WordPr
 ![MongoDB](https://img.shields.io/badge/MongoDB-4ea94b?style=for-the-badge&logo=mongodb&logoColor=white)
 ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
 
-**E-commerce & CMS**<br>
-![Shopify](https://img.shields.io/badge/Shopify-7AB55C?style=for-the-badge&logo=shopify&logoColor=white)
-![Liquid](https://img.shields.io/badge/Liquid-0c0a08?style=for-the-badge&logo=shopify&logoColor=white)
+**CMS**<br>
 ![WordPress](https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white)
 
 **AI**<br>
@@ -115,9 +121,9 @@ I build **custom web apps & SaaS, Shopify stores and custom Shopify apps, WordPr
 
 ### 🤝 Have a project in mind?
 
-Open to **freelance projects, Shopify work, AI builds and collaborations**.
+Open to **freelance projects, SaaS and web app builds, WordPress sites, AI features and collaborations**.
 Tell me what you need. You'll get a free discovery call and a **fixed quote**, with no surprise invoices.
 
-**[Start a project →](https://www.taniaahmad.site)** · **[Free Shopify store audit →](https://www.taniaahmad.site/free-store-audit)**
+**[Start a project →](https://www.taniaahmad.site/contact)** · **[Free website audit →](https://www.taniaahmad.site/free-website-audit)**
 
 > *"Turning complex problems into fast, clean products people actually use."*
